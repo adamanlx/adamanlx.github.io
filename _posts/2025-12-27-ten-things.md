@@ -11,6 +11,36 @@ I once saw a kooky old professor website with a page full of lists of ten things
 <section class="lists" markdown=1>
 
 <div markdown=1>
+### Ten best songs I discovered in 2026
+
+1. [deadname! - FLASCH, Cara McKenzie](https://www.youtube.com/watch?v=6fZsGtJX61o)
+2. [Go Easy - Dua Lipa](https://www.youtube.com/watch?v=jiC-FwD3KwY)
+3. [It Only Took A Minute - Rachelle Ferrell](https://www.youtube.com/watch?v=vQ3t5ieiF4E)
+4. [Kiss - D'Leesa](https://www.youtube.com/watch?v=OK4nMh6nvkw)
+5. [Roma Fade - Andrew Bird](https://www.youtube.com/watch?v=0iMwRlpbkBY)
+6. [THE NATURE OF POWER - Sudan Archives](https://www.youtube.com/watch?v=NNHMqgNQa98)
+7. [Theme Song of Love (爱的主打歌) - Elva Hsiao](https://www.youtube.com/watch?v=EHMm_ElRvMA)
+8. [Tismin - Mohamed Allaoua](https://www.youtube.com/watch?v=MPJ_ijTB9zs)
+9. [Why's this dealer? - Niko B](https://www.youtube.com/watch?v=SerTJpflwMM)
+10. [Yolele - Papa Wemba](https://www.youtube.com/watch?v=tXursFK5KsY)
+</div>
+
+<div markdown=1>
+### Ten songs I'll never skip
+
+1. [Feel Good - Charlotte Cardin](https://www.youtube.com/watch?v=_eUYB7M4EDE)
+2. [Freed From Desire - Gala](https://www.youtube.com/watch?v=Qvu033SBMYU)
+3. [Hale-Bopp - Seeed](https://www.youtube.com/watch?v=wK6rwNi_gx4)
+4. [I Didn't Just Come Here To Dance - Carly Rae Jepsen](https://www.youtube.com/watch?v=U_Ff9Koz88E)
+5. [Not About You - Haiku Hands](https://www.youtube.com/watch?v=sbHxzMm0uOc)
+6. [Set My Heart On Fire - Majestic, The Jammin Kid, Céline Dion, The Whispers](https://www.youtube.com/watch?v=XZ5kN9yzfjc)
+7. [Softly (Tokyo) - Benny Sings](https://www.youtube.com/watch?v=X44v-em8AwA)
+8. [Tension - Kylie Minogue](https://www.youtube.com/watch?v=4P-Cvro0ZTQ)
+9. [Vanish Into You - Lady Gaga](https://www.youtube.com/watch?v=tQHLIRCcfio)
+10. [You May Be Right - Billy Joel](https://www.youtube.com/watch?v=ilsv0C1-aBw)
+</div>
+
+<div markdown=1>
 ### Ten really hard things about Japanese after I've been learning it for over a decade
 
 1. Never being *quite* sure when pronouns are clear from context
