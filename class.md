@@ -81,33 +81,51 @@ Homework prompts are vague on purpose. You'll have to make decisions about how a
 
 ### February 4: Lists and loops
 
+Write a bunch of mini-programs that can do the following, using comments and print statements to clearly communicate to the reader what parts of your code do what.
+
+|task|example input|example output|
+|-|-|-|
+|find the sum, average, minimum, and maximum of a list of numbers|[1, 5, 9]|sum: 15; average: 5; minimum: 1; maximum: 9|
+|find how many times the string "hi" appears in a list of strings|["hi", "bye", "bye", "hi", "bye"]|2|
+|pull out out every other element of a given list|["a", "b", "c", "d", "e"]|["a", "c", "e"]|
+|pull out just the elements greater than 5|[1, 6, 9, 3, 10, 2]|[6, 9, 10]|
+|square every element|[1, 5, 3]|[1, 25, 9]|
+|remove duplicates, preserving original order|[1, 3, 2, 2, 3, 1, 4]|[1, 3, 2, 4]|
+|reverse|[1, 2, 3, 4]|[4, 3, 2, 1]|
+|move the zeroes to the right, otherwise preserving original order|[1, 0, 2, 0, 3, 4]|[1, 2, 3, 4, 0, 0]|
+|find the elements common to two lists|[1, 2, 3, 4] and [1, 4, 9, 16]|[1, 4]|
+|turn a 2D list into a 1D list|[ [1, 2, 3], [4, 5, 6], [], [7, 8, 9] ]|[1, 2, 3, 4, 5, 6, 7, 8, 9]
+|find the sublist in a 2D list that has the highest sum|[ [1, 1, 1], [], [200, 300] ]|[200, 300]|
+
+Some of these can be accomplished in a single line of code. If you are up for some exploration, see what you can discover by searching online.
+
+Python gives you built-in ways to do some of these tasks. If so, see if you can do them manually.
+
+It may be easier or harder to do some of these tasks "in place" (modifying the original array) or by creating a new list stored in a new variable. If you figure out how to do a task one way, try modifying your code to do it the other way.
+
+Start thinking about "weird inputs." After you write your code, can you find inputs it doesn't work with? Does your code work if the input is the empty list, []?
+
+### February 18: "Job day": Industry norms, documentation, learning to learn
+
 By today at the latest I will have released a complete plan for the last three meetings of the semester.
 
-Make a Python version of [Wordle](https://hellowordl.net/). Submit the Python file.
+Make a Python version of [Wordle](https://hellowordl.net/). Submit the Python file. Also submit three or so ideas for your final project.
 
-### February 18: File input/output, csv, command-line arguments
+### March 4 or 11: File input/output, csv, command-line arguments
 
 Write a script that takes in a `.txt` file, sorts the lines alphabetically, capitalizes each line, and puts the results in a new `.txt` file. Allow the names of the input and output files to be specified via command-line arguments, and provide a default output file name if none is provided. Then modify your script to work with `.csv` files as well. Submit the Python file and two files, one `.txt` and one `.csv`, that work with your Python script.
-
-Begin thinking about final project ideas.
-
-### March 4 or 11: Git
-
-Install git and make a GitHub or GitLab account. Create a repository and push several commits to it. Submit a link to your repository. Make sure it's public. If you can open an incognito tab and view your repository, you're good to go.
-
-Submit two or three final project ideas.
 
 ### March 18: Dictionaries and functions
 
 Make a Python version of an ATM. Allow users to create accounts, sign in and out of accounts, and deposit and withdraw money. Come up with two or three new features and implement them. Hint: use a dictionary to associate account names with account balances.
 
-Think carefully about things a user should *not* be allowed to do, like withdraw more money than they have, and test your program rigorously to ensure these can't happen.
-
-Look for chances to put reused code in functions. Create a git repository for your ATM and push regularly with informative, imperative commit messages. Submit a link to your repository.
+Think carefully about things a user should *not* be allowed to do, like withdraw more money than they have, and test your program rigorously to ensure these can't happen. Look for chances to put reused code in functions. 
 
 This is our homework grand finale. You'll have to synthesize all the fundamentals. You got this!
 
-### March 25: Learning to learn: documentation
+### March 25: Git
+
+Install git and make a GitHub or GitLab account. Create a repository and push several commits to it. Submit a link to your repository. Make sure it's public. If you can open an incognito tab and view your repository, you're good to go.
 
 Begin working on your final project.
 
