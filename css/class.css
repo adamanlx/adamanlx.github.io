@@ -11,3 +11,13 @@ body {
 code {
     background-color: #efefef;
 }
+
+table {
+    border-collapse: collapse;
+    border-style: hidden;
+}
+
+th, td {
+    border: solid 1px black;
+    text-align: left;
+}
