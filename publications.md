@@ -19,6 +19,12 @@ With Jean Paul Ngoboka.
 
 ## Conference Presentations
 
+### Nonfocal triggers of focal morphology in Kinyarwanda (2027)
+
+2027 LSA Annual Meeting.
+
+[Poster (PDF)](/pub/2027-lsa.pdf)
+
 ### Variation in Kinyarwanda *ra-* (2026)
 
 ACAL 57. With Jean Paul Ngoboka.
