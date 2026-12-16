@@ -73,11 +73,15 @@ The Student Access Center (SAC) coordinates academic accommodations and services
 
 Install Python and VSCode. Be able to open a terminal in VSCode and successfully run the command `python -v`. Submit a screenshot of VSCode and write a brief introduction about yourself, your research, and what you want to learn. Later class meetings will cover topics of student interest.
 
+**Song of the week** [divine, immaculate, exclusive sade mix - ackerlady](https://www.youtube.com/watch?v=ml5aNNsmYSg)
+
 ### January 28: The command line, conditionals, and `input()`
 
 Think about a set of decisions you make in your daily life and model them using the new techniques from class. Incorporate numbers, strings, and nested conditionals. Submit the Python file.
 
 Homework prompts are vague on purpose. You'll have to make decisions about how a useful program should behave, and there is no "one solution."
+
+**Song of the week** [If - Janet Jackson (Kaytranada Remix)](https://www.youtube.com/watch?v=WERGtxSU-Ww)
 
 ### February 4: Lists and loops
 
@@ -105,15 +109,21 @@ It may be easier or harder to do some of these tasks "in place" (modifying the o
 
 Start thinking about "weird inputs." After you write your code, can you find inputs it doesn't work with? Does your code work if the input is the empty list, []?
 
+**Song of the week** [Starting From Zero - Justice, Michael McDonald](https://www.youtube.com/watch?v=ez0R0BYrtTw)
+
 ### February 18: "Job day": Industry norms, documentation, learning to learn
 
 By today at the latest I will have released a complete plan for the last three meetings of the semester.
 
 Make a Python version of [Wordle](https://hellowordl.net/). Submit the Python file. Also submit three or so ideas for your final project.
 
+**Song of the week** [I Quit - Ordinary Peoples](https://www.youtube.com/watch?v=Hzo2pvm_va4)
+
 ### March 4 or 11: File input/output, csv, command-line arguments
 
 Write a script that takes in a `.txt` file, sorts the lines alphabetically, capitalizes each line, and puts the results in a new `.txt` file. Allow the names of the input and output files to be specified via command-line arguments, and provide a default output file name if none is provided. Then modify your script to work with `.csv` files as well. Submit the Python file and two files, one `.txt` and one `.csv`, that work with your Python script.
+
+**Song of the week** [Get Outta My Dreams, Get Into My Car - Billy Ocean](https://www.youtube.com/watch?v=hwyEKVlGLb8)
 
 ### March 18: Dictionaries and functions
 
@@ -123,11 +133,15 @@ Think carefully about things a user should *not* be allowed to do, like withdraw
 
 This is our homework grand finale. You'll have to synthesize all the fundamentals. You got this!
 
+**Song of the week** [Hysteria - Def Leppard](https://www.youtube.com/watch?v=hwyEKVlGLb8)
+
 ### March 25: Git
 
 Install git and make a GitHub or GitLab account. Create a repository and push several commits to it. Submit a link to your repository. Make sure it's public. If you can open an incognito tab and view your repository, you're good to go.
 
 Begin working on your final project.
+
+**Song of the week** [Pelvis Pusher - Vintage Trouble](https://www.youtube.com/watch?v=ZMCutWGTHSU)
 
 ### Looking ahead: Topics of student interest
 
