@@ -6,8 +6,6 @@ css: class
 
 # Programming for Researchers
 
-This document is **under construction** and nothing is final.
-
 This is the course website for Programming for Researchers. All course updates will be posted here or sent directly to your KU email.
 
 **Instructor:** [Adam An](https://theycallmezeal.me) [aan@ku.edu](mailto:aan@ku.edu), supervised by Lacey Wade [laceywade@ku.edu](mailto:laceywade@ku.edu).
@@ -16,7 +14,7 @@ This is the course website for Programming for Researchers. All course updates w
 
 **Time and place:** Thursdays 4-5:30 pm, location TBD.
 
-**Office hours:** TBD.
+**Office hours:** Mondays 10-12am and 2-3pm or by appointment. Find me on the fourth floor of Blake Hall.
 
 <details markdown=1>
 
@@ -65,7 +63,7 @@ The Student Access Center (SAC) coordinates academic accommodations and services
 
 </details>
 
-**Course notes:** TBD.
+**Course notes:** [Link to course notes Google Doc](https://docs.google.com/document/d/1xjHT3rJARG3zygZ6w9wiLbUAalQ2llY0qHYAi2B6YV8/edit?usp=sharing)
 
 ## Schedule and homework
 
