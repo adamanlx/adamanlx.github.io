@@ -12,7 +12,7 @@ This is the course website for Programming for Researchers. All course updates w
 
 **Credit hours:** 1.
 
-**Time and place:** Thursdays 4-5:30 pm, location TBD.
+**Time and place:** Thursdays 4-5:30 pm, Blake 111.
 
 **Office hours:** Mondays 10-12am and 2-3pm or by appointment. Find me on the fourth floor of Blake Hall.
 
